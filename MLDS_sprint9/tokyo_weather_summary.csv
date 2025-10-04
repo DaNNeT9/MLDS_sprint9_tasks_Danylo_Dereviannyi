@@ -1,0 +1,35 @@
+Date,Max Temperature,Min Temperature,Precipitation,Wind Speed,Weather Description,Is Hot Day,Is Windy Day,Is Rainy Day
+2025-09-01,33.7,25.0,0.0,8.6,Partly cloudy,True,False,False
+2025-09-02,33.9,26.2,0.2,9.1,Light drizzle,True,False,True
+2025-09-03,33.0,24.6,0.0,6.3,Overcast,True,False,False
+2025-09-04,26.1,24.2,4.8,4.7,Slight rain,False,False,True
+2025-09-05,26.2,23.6,108.2,10.6,Heavy rain,False,False,True
+2025-09-06,31.6,22.1,0.0,6.5,Overcast,True,False,False
+2025-09-07,31.2,23.4,0.0,7.6,Mainly clear,True,False,False
+2025-09-08,33.0,23.3,0.0,4.4,Overcast,True,False,False
+2025-09-09,31.8,24.7,0.0,7.0,Mainly clear,True,False,False
+2025-09-10,30.0,24.6,4.5,6.8,Dense drizzle,False,False,True
+2025-09-11,29.9,24.2,2.5,6.7,Moderate drizzle,False,False,True
+2025-09-12,26.9,22.6,9.7,5.6,Slight rain,False,False,True
+2025-09-13,29.0,22.6,10.2,9.8,Slight rain,False,False,True
+2025-09-14,32.9,26.5,0.1,9.2,Light drizzle,True,False,True
+2025-09-15,29.6,23.6,0.2,4.2,Light drizzle,False,False,True
+2025-09-16,31.9,24.0,1.6,7.6,Moderate drizzle,True,False,True
+2025-09-17,33.0,24.1,0.0,6.8,Overcast,True,False,False
+2025-09-18,34.5,23.1,5.2,8.3,Slight rain,True,False,True
+2025-09-19,25.0,19.8,11.6,5.6,Moderate rain,False,False,True
+2025-09-20,26.0,20.4,0.1,7.8,Light drizzle,False,False,True
+2025-09-21,29.8,22.3,0.7,9.4,Light drizzle,False,False,True
+2025-09-22,25.8,18.6,0.0,8.2,Overcast,False,False,False
+2025-09-23,24.2,17.5,0.0,6.0,Partly cloudy,False,False,False
+2025-09-24,26.0,17.1,0.0,5.3,Partly cloudy,False,False,False
+2025-09-25,26.4,18.2,0.0,6.2,Overcast,False,False,False
+2025-09-26,30.3,20.0,0.0,5.7,Partly cloudy,True,False,False
+2025-09-27,27.4,20.9,0.0,5.5,Overcast,False,False,False
+2025-09-28,27.0,19.0,0.0,8.3,Partly cloudy,False,False,False
+2025-09-29,30.5,23.2,0.6,9.6,Light drizzle,True,False,True
+2025-09-30,26.0,20.5,0.0,5.2,Overcast,False,False,False
+2025-10-01,21.0,18.5,19.9,5.2,Moderate rain,False,False,True
+2025-10-02,27.0,17.0,0.0,5.6,Overcast,False,False,False
+2025-10-03,25.0,18.1,0.0,5.6,Overcast,False,False,False
+2025-10-04,21.4,18.5,1.3,3.9,Moderate drizzle,False,False,True

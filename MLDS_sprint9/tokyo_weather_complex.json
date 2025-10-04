@@ -1,0 +1,280 @@
+{
+    "city": "Tokyo",
+    "latitude": 35.7,
+    "longitude": 139.6875,
+    "timezone": "Asia/Tokyo",
+    "daily": [
+        {
+            "date": "2025-09-01",
+            "temperature_max": 33.7,
+            "temperature_min": 25.0,
+            "precipitation": 0.0,
+            "wind_speed": 8.6,
+            "description": "Partly cloudy"
+        },
+        {
+            "date": "2025-09-02",
+            "temperature_max": 33.9,
+            "temperature_min": 26.2,
+            "precipitation": 0.2,
+            "wind_speed": 9.1,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-03",
+            "temperature_max": 33.0,
+            "temperature_min": 24.6,
+            "precipitation": 0.0,
+            "wind_speed": 6.3,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-04",
+            "temperature_max": 26.1,
+            "temperature_min": 24.2,
+            "precipitation": 4.8,
+            "wind_speed": 4.7,
+            "description": "Slight rain"
+        },
+        {
+            "date": "2025-09-05",
+            "temperature_max": 26.2,
+            "temperature_min": 23.6,
+            "precipitation": 108.2,
+            "wind_speed": 10.6,
+            "description": "Heavy rain"
+        },
+        {
+            "date": "2025-09-06",
+            "temperature_max": 31.6,
+            "temperature_min": 22.1,
+            "precipitation": 0.0,
+            "wind_speed": 6.5,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-07",
+            "temperature_max": 31.2,
+            "temperature_min": 23.4,
+            "precipitation": 0.0,
+            "wind_speed": 7.6,
+            "description": "Mainly clear"
+        },
+        {
+            "date": "2025-09-08",
+            "temperature_max": 33.0,
+            "temperature_min": 23.3,
+            "precipitation": 0.0,
+            "wind_speed": 4.4,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-09",
+            "temperature_max": 31.8,
+            "temperature_min": 24.7,
+            "precipitation": 0.0,
+            "wind_speed": 7.0,
+            "description": "Mainly clear"
+        },
+        {
+            "date": "2025-09-10",
+            "temperature_max": 30.0,
+            "temperature_min": 24.6,
+            "precipitation": 4.5,
+            "wind_speed": 6.8,
+            "description": "Dense drizzle"
+        },
+        {
+            "date": "2025-09-11",
+            "temperature_max": 29.9,
+            "temperature_min": 24.2,
+            "precipitation": 2.5,
+            "wind_speed": 6.7,
+            "description": "Moderate drizzle"
+        },
+        {
+            "date": "2025-09-12",
+            "temperature_max": 26.9,
+            "temperature_min": 22.6,
+            "precipitation": 9.7,
+            "wind_speed": 5.6,
+            "description": "Slight rain"
+        },
+        {
+            "date": "2025-09-13",
+            "temperature_max": 29.0,
+            "temperature_min": 22.6,
+            "precipitation": 10.2,
+            "wind_speed": 9.8,
+            "description": "Slight rain"
+        },
+        {
+            "date": "2025-09-14",
+            "temperature_max": 32.9,
+            "temperature_min": 26.5,
+            "precipitation": 0.1,
+            "wind_speed": 9.2,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-15",
+            "temperature_max": 29.6,
+            "temperature_min": 23.6,
+            "precipitation": 0.2,
+            "wind_speed": 4.2,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-16",
+            "temperature_max": 31.9,
+            "temperature_min": 24.0,
+            "precipitation": 1.6,
+            "wind_speed": 7.6,
+            "description": "Moderate drizzle"
+        },
+        {
+            "date": "2025-09-17",
+            "temperature_max": 33.0,
+            "temperature_min": 24.1,
+            "precipitation": 0.0,
+            "wind_speed": 6.8,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-18",
+            "temperature_max": 34.5,
+            "temperature_min": 23.1,
+            "precipitation": 5.2,
+            "wind_speed": 8.3,
+            "description": "Slight rain"
+        },
+        {
+            "date": "2025-09-19",
+            "temperature_max": 25.0,
+            "temperature_min": 19.8,
+            "precipitation": 11.6,
+            "wind_speed": 5.6,
+            "description": "Moderate rain"
+        },
+        {
+            "date": "2025-09-20",
+            "temperature_max": 26.0,
+            "temperature_min": 20.4,
+            "precipitation": 0.1,
+            "wind_speed": 7.8,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-21",
+            "temperature_max": 29.8,
+            "temperature_min": 22.3,
+            "precipitation": 0.7,
+            "wind_speed": 9.4,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-22",
+            "temperature_max": 25.8,
+            "temperature_min": 18.6,
+            "precipitation": 0.0,
+            "wind_speed": 8.2,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-23",
+            "temperature_max": 24.2,
+            "temperature_min": 17.5,
+            "precipitation": 0.0,
+            "wind_speed": 6.0,
+            "description": "Partly cloudy"
+        },
+        {
+            "date": "2025-09-24",
+            "temperature_max": 26.0,
+            "temperature_min": 17.1,
+            "precipitation": 0.0,
+            "wind_speed": 5.3,
+            "description": "Partly cloudy"
+        },
+        {
+            "date": "2025-09-25",
+            "temperature_max": 26.4,
+            "temperature_min": 18.2,
+            "precipitation": 0.0,
+            "wind_speed": 6.2,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-26",
+            "temperature_max": 30.3,
+            "temperature_min": 20.0,
+            "precipitation": 0.0,
+            "wind_speed": 5.7,
+            "description": "Partly cloudy"
+        },
+        {
+            "date": "2025-09-27",
+            "temperature_max": 27.4,
+            "temperature_min": 20.9,
+            "precipitation": 0.0,
+            "wind_speed": 5.5,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-09-28",
+            "temperature_max": 27.0,
+            "temperature_min": 19.0,
+            "precipitation": 0.0,
+            "wind_speed": 8.3,
+            "description": "Partly cloudy"
+        },
+        {
+            "date": "2025-09-29",
+            "temperature_max": 30.5,
+            "temperature_min": 23.2,
+            "precipitation": 0.6,
+            "wind_speed": 9.6,
+            "description": "Light drizzle"
+        },
+        {
+            "date": "2025-09-30",
+            "temperature_max": 26.0,
+            "temperature_min": 20.5,
+            "precipitation": 0.0,
+            "wind_speed": 5.2,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-10-01",
+            "temperature_max": 21.0,
+            "temperature_min": 18.5,
+            "precipitation": 19.9,
+            "wind_speed": 5.2,
+            "description": "Moderate rain"
+        },
+        {
+            "date": "2025-10-02",
+            "temperature_max": 27.0,
+            "temperature_min": 17.0,
+            "precipitation": 0.0,
+            "wind_speed": 5.6,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-10-03",
+            "temperature_max": 25.0,
+            "temperature_min": 18.1,
+            "precipitation": 0.0,
+            "wind_speed": 5.6,
+            "description": "Overcast"
+        },
+        {
+            "date": "2025-10-04",
+            "temperature_max": 21.4,
+            "temperature_min": 18.5,
+            "precipitation": 1.3,
+            "wind_speed": 3.9,
+            "description": "Moderate drizzle"
+        }
+    ]
+}
